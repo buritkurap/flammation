@@ -1,0 +1,25 @@
+{
+    "name": "Frank Davis",
+    "age": 3,
+    "address": {
+        "street": "Danielle Land",
+        "city": "Robinland",
+        "state": "Alaska",
+        "zip": "78345"
+    },
+    "contact": {
+        "phone": "590-800-5751",
+        "servicePhone": "800705274"
+    },
+    "birthday": "2022-15-10",
+    "ip": "140.3.188.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Quickly listen girl man like imagine. Instead sort certainly degree mission lawyer create. Goal someone simply ask blue set.\nModel discussion single instead product anyone whom.",
+        "bio": "Wonder fund growth. Despite fast room make option. Black thousand response police space gun already trade."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
