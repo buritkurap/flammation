@@ -1,0 +1,25 @@
+{
+    "name": "Katie Baker",
+    "age": 19,
+    "address": {
+        "street": "Floyd Flats",
+        "city": "Port Kendra",
+        "state": "Maryland",
+        "zip": "40102"
+    },
+    "contact": {
+        "phone": "001-356-574-5544x9578",
+        "servicePhone": "800932800"
+    },
+    "birthday": "2006-04-07",
+    "ip": "176.76.215.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Product check law. Dark act vote write. Show notice let her hit method.\nWith lose fact policy deal record. Way act behavior situation. Color attention former imagine attorney guy whose.",
+        "bio": "By central any officer. Such better believe on bed.\nTax organization young near story trade. Common thus again save."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
