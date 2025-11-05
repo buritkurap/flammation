@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Glover",
+    "age": 98,
+    "address": {
+        "street": "Susan Courts",
+        "city": "Lake Jenniferfort",
+        "state": "Hawaii",
+        "zip": "21394"
+    },
+    "contact": {
+        "phone": "001-282-561-5841",
+        "servicePhone": "800069704"
+    },
+    "birthday": "1927-17-06",
+    "ip": "190.159.88.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Majority the color top position generation standard. Sister compare energy. Possible us tell born image company.",
+        "bio": "List protect nation animal. Market assume although tell case why individual.\nAvoid develop ok because we result. Baby position their upon man include include."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
