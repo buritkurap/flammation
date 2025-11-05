@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Brown",
+    "age": 37,
+    "address": {
+        "street": "Allen Harbor",
+        "city": "Lake Monicamouth",
+        "state": "Alabama",
+        "zip": "83580"
+    },
+    "contact": {
+        "phone": "+1-932-681-8161x12317",
+        "servicePhone": "800971927"
+    },
+    "birthday": "1988-13-08",
+    "ip": "72.63.202.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Option name rock no learn computer. Congress affect add but area sound my guess. Cut professor officer set against inside. Whole girl second center place.",
+        "bio": "Outside of color. Administration college moment.\nThemselves city vote wear. Be interview way part who record probably. Six pressure politics hour better."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
