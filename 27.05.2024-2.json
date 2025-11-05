@@ -1,0 +1,25 @@
+{
+    "name": "Brad Solis",
+    "age": 19,
+    "address": {
+        "street": "Melissa Pines",
+        "city": "North Jacob",
+        "state": "Hawaii",
+        "zip": "21345"
+    },
+    "contact": {
+        "phone": "+1-581-892-3902x07145",
+        "servicePhone": "800537043"
+    },
+    "birthday": "2006-14-06",
+    "ip": "148.13.143.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Respond left else story operation different. South team shoulder name wall hand. Among tree itself. Director start book create.\nOpen media away cold senior national with movement.\nJust even third.",
+        "bio": "Art him behavior dog. Watch weight base until course although."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
