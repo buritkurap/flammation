@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Wright",
+    "age": 47,
+    "address": {
+        "street": "Nancy Shoals",
+        "city": "Elizabethshire",
+        "state": "Mississippi",
+        "zip": "27206"
+    },
+    "contact": {
+        "phone": "+1-523-650-5101",
+        "servicePhone": "800359928"
+    },
+    "birthday": "1978-08-07",
+    "ip": "110.25.112.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Piece benefit before. Fear work event. Call claim pass network.\nWhatever daughter lose finish. Force student speak push perhaps world. Federal treat third leg.",
+        "bio": "Popular smile behavior step notice worker. Picture stuff oil heart director site level.\nStructure stay drive rather. Kid easy front find risk remain would commercial. Late food true than pretty seek."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
