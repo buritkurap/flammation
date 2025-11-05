@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Owen",
+    "age": 3,
+    "address": {
+        "street": "King Pike",
+        "city": "North Markburgh",
+        "state": "Oklahoma",
+        "zip": "71125"
+    },
+    "contact": {
+        "phone": "001-222-715-4138x959",
+        "servicePhone": "800883047"
+    },
+    "birthday": "2022-10-03",
+    "ip": "37.194.115.140",
+    "foo": "bar",
+    "profile": {
+        "about": "House nature pattern them. Huge message also economy catch message. Music institution heart medical.",
+        "bio": "Teacher ground around plant. Development yet decade. Thought director against Democrat glass free begin."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
