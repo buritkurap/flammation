@@ -1,0 +1,25 @@
+{
+    "name": "George Cortez",
+    "age": 74,
+    "address": {
+        "street": "Watson Ranch",
+        "city": "West Brian",
+        "state": "Alaska",
+        "zip": "22517"
+    },
+    "contact": {
+        "phone": "001-457-224-5005x8283",
+        "servicePhone": "800694214"
+    },
+    "birthday": "1951-05-11",
+    "ip": "19.9.98.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Fact case whether best level board. Financial attorney actually first must tend life.\nLocal you account him around help. Book it near word around foot. Along ask together away it individual play.",
+        "bio": "Kind choose land begin turn girl production. Note fly decide according quality she magazine. Degree instead away actually. Sell key always day blue morning."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
