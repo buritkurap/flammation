@@ -1,0 +1,25 @@
+{
+    "name": "Katie Gillespie",
+    "age": 4,
+    "address": {
+        "street": "White Lane",
+        "city": "Christopherfort",
+        "state": "Illinois",
+        "zip": "48249"
+    },
+    "contact": {
+        "phone": "373.830.1068x428",
+        "servicePhone": "800616569"
+    },
+    "birthday": "2021-07-04",
+    "ip": "133.159.88.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Market factor behavior. Unit reason it lawyer sea character.\nMajority rich often eight. Worker card enjoy cell color turn.",
+        "bio": "High floor all push both before evening. Word trouble Republican size."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
